@@ -1,0 +1,1109 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KeyAtlas — Shortcuts & Alt Codes</title>
+    <style>
+        :root {
+            --bg: #f1f5f9;
+            --surface: #ffffff;
+            --surface-hover: #f8fafc;
+            --border: #cbd5e1;
+            --text: #0f172a;
+            --text-soft: #334155;
+            --muted: #64748b;
+            --accent: #0284c7;
+            --accent-bg: rgba(2, 132, 199, 0.09);
+            --kbd-bg: #f8fafc;
+            --kbd-border: #94a3b8;
+            --kbd-text: #0f172a;
+            --shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+        }
+
+        [data-theme="dark"] {
+            --bg: #0f172a;
+            --surface: #1e293b;
+            --surface-hover: #273549;
+            --border: #334155;
+            --text: #f1f5f9;
+            --text-soft: #cbd5e1;
+            --muted: #94a3b8;
+            --accent: #38bdf8;
+            --accent-bg: rgba(56, 189, 248, 0.12);
+            --kbd-bg: #0f172a;
+            --kbd-border: #475569;
+            --kbd-text: #ffffff;
+            --shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            min-height: 100vh;
+            padding: 24px 16px 60px;
+            transition: background 0.25s, color 0.25s;
+        }
+
+        .container {
+            max-width: 980px;
+            margin: 0 auto;
+        }
+
+        /* Icônes SVG */
+        .icon-logo {
+            width: 28px;
+            height: 28px;
+            color: var(--accent);
+            flex-shrink: 0;
+        }
+
+        .icon {
+            width: 18px;
+            height: 18px;
+            flex-shrink: 0;
+        }
+
+        .icon-btn {
+            width: 24px;
+            height: 24px;
+            color: var(--accent);
+            flex-shrink: 0;
+        }
+
+        /* Barre du haut */
+        .top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-bottom: 24px;
+        }
+
+        .brand h1 {
+            font-size: 2rem;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            display: flex;
+            align-items: center;
+            gap: 9px;
+        }
+
+        .brand h1 span {
+            color: var(--accent);
+        }
+
+        .subtitle {
+            color: var(--muted);
+            font-size: 0.95rem;
+            margin-top: 4px;
+        }
+
+        .top-actions {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .lang-wrap {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 0 12px;
+            height: 40px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: var(--shadow);
+            color: var(--text);
+        }
+
+        .lang-wrap:hover {
+            border-color: var(--accent);
+        }
+
+        .lang-select {
+            background: transparent;
+            border: none;
+            color: var(--text);
+            font-family: inherit;
+            font-size: 0.9rem;
+            font-weight: 700;
+            cursor: pointer;
+            outline: none;
+            padding-right: 4px;
+        }
+
+        .lang-select option {
+            background: var(--surface);
+            color: var(--text);
+        }
+
+        .theme-btn {
+            background: var(--surface);
+            color: var(--text);
+            border: 1px solid var(--border);
+            height: 40px;
+            padding: 0 16px;
+            border-radius: 10px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            cursor: pointer;
+            box-shadow: var(--shadow);
+            transition: all 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .theme-btn:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+
+        /* Les 2 gros boutons principaux */
+        .two-buttons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-bottom: 28px;
+        }
+
+        @media (max-width: 640px) {
+            .two-buttons {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .big-btn {
+            background: var(--surface);
+            border: 2px solid var(--border);
+            border-radius: 16px;
+            padding: 24px 20px;
+            color: var(--text);
+            text-align: left;
+            cursor: pointer;
+            box-shadow: var(--shadow);
+            transition: all 0.2s;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .big-btn:hover {
+            border-color: var(--accent);
+            transform: translateY(-2px);
+        }
+
+        .big-btn.active {
+            background: var(--accent-bg);
+            border-color: var(--accent);
+        }
+
+        .big-btn-head {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .big-btn-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--accent);
+        }
+
+        .big-btn-desc {
+            font-size: 0.9rem;
+            color: var(--text-soft);
+        }
+
+        /* Zone de contenu */
+        .panel {
+            display: none;
+        }
+        .panel.active {
+            display: block;
+        }
+
+        .search-wrap {
+            position: relative;
+            margin-bottom: 22px;
+        }
+
+        .search-icon {
+            position: absolute;
+            left: 16px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 19px;
+            height: 19px;
+            color: var(--muted);
+            pointer-events: none;
+        }
+
+        .search-box {
+            width: 100%;
+            background: var(--surface);
+            border: 2px solid var(--border);
+            color: var(--text);
+            padding: 14px 18px 14px 46px;
+            border-radius: 12px;
+            font-size: 1rem;
+            outline: none;
+            box-shadow: var(--shadow);
+        }
+
+        .search-box:focus {
+            border-color: var(--accent);
+        }
+
+        .group-title {
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--accent);
+            margin: 24px 0 12px;
+            padding-bottom: 6px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        /* Grille Raccourcis Clavier */
+        .shortcuts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+            gap: 12px;
+        }
+
+        .shortcut-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 14px 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            box-shadow: var(--shadow);
+        }
+
+        .keys {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 6px;
+        }
+
+        kbd {
+            background: var(--kbd-bg);
+            border: 1px solid var(--kbd-border);
+            border-bottom-width: 3px;
+            border-radius: 6px;
+            padding: 4px 10px;
+            font-family: inherit;
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--kbd-text);
+        }
+
+        .plus {
+            color: var(--muted);
+            font-weight: 700;
+        }
+
+        .desc {
+            font-size: 0.92rem;
+            color: var(--text-soft);
+            line-height: 1.4;
+        }
+
+        /* Grille Codes Alt */
+        .alt-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+            gap: 10px;
+        }
+
+        .alt-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 12px 6px;
+            text-align: center;
+            cursor: pointer;
+            color: var(--text);
+            box-shadow: var(--shadow);
+            transition: all 0.15s;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .alt-card:hover {
+            border-color: var(--accent);
+            background: var(--surface-hover);
+            transform: translateY(-2px);
+        }
+
+        .alt-char {
+            font-size: 1.75rem;
+            line-height: 1.2;
+            min-height: 34px;
+        }
+
+        .alt-code {
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: var(--accent);
+            background: var(--accent-bg);
+            padding: 2px 8px;
+            border-radius: 6px;
+        }
+
+        .alt-name {
+            font-size: 0.72rem;
+            color: var(--muted);
+            max-width: 100%;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        .empty {
+            color: var(--muted);
+            text-align: center;
+            padding: 30px;
+            font-size: 0.95rem;
+        }
+
+        .toast {
+            position: fixed;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%) translateY(80px);
+            background: #10b981;
+            color: #052e16;
+            font-weight: 700;
+            padding: 10px 20px;
+            border-radius: 999px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+            opacity: 0;
+            transition: all 0.25s;
+            pointer-events: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .toast.show {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="top-bar">
+            <div class="brand">
+                <h1>
+                    <svg class="icon-logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/>
+                        <line x1="8" y1="2" x2="8" y2="18"/>
+                        <line x1="16" y1="6" x2="16" y2="22"/>
+                    </svg>
+                    Key<span>Atlas</span>
+                </h1>
+                <p class="subtitle" id="subtitleText"></p>
+            </div>
+
+            <div class="top-actions">
+                <div class="lang-wrap">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"/>
+                        <line x1="2" y1="12" x2="22" y2="12"/>
+                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                    </svg>
+                    <select id="langSelect" class="lang-select" aria-label="Language">
+                        <option value="fr">Français</option>
+                        <option value="en">English</option>
+                        <option value="es">Español</option>
+                        <option value="de">Deutsch</option>
+                        <option value="it">Italiano</option>
+                        <option value="pt">Português</option>
+                    </select>
+                </div>
+
+                <button class="theme-btn" id="themeBtn">
+                    <svg id="themeIconMoon" class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                    </svg>
+                    <svg id="themeIconSun" class="icon" style="display:none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"/>
+                        <line x1="12" y1="1" x2="12" y2="3"/>
+                        <line x1="12" y1="21" x2="12" y2="23"/>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                        <line x1="1" y1="12" x2="3" y2="12"/>
+                        <line x1="21" y1="12" x2="23" y2="12"/>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                    </svg>
+                    <span id="themeLabel"></span>
+                </button>
+            </div>
+        </header>
+
+        <!-- LES 2 BOUTONS -->
+        <div class="two-buttons">
+            <button class="big-btn" id="btn1">
+                <div class="big-btn-head">
+                    <svg class="icon-btn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="4" width="20" height="16" rx="2"/>
+                        <path d="M6 8h.01M10 8h.01M14 8h.01M18 8h.01M8 12h.01M12 12h.01M16 12h.01M7 16h10"/>
+                    </svg>
+                    <span class="big-btn-title" id="btn1Title"></span>
+                </div>
+                <span class="big-btn-desc" id="btn1Desc"></span>
+            </button>
+
+            <button class="big-btn" id="btn2">
+                <div class="big-btn-head">
+                    <svg class="icon-btn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M18 3a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3H6a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3V6a3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3h12a3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
+                    </svg>
+                    <span class="big-btn-title" id="btn2Title"></span>
+                </div>
+                <span class="big-btn-desc" id="btn2Desc"></span>
+            </button>
+        </div>
+
+        <!-- CONTENU BOUTON 1 : RACCOURCIS CLAVIER -->
+        <div id="panel1" class="panel">
+            <div class="search-wrap">
+                <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                </svg>
+                <input type="text" id="search1" class="search-box">
+            </div>
+            <div id="content1"></div>
+        </div>
+
+        <!-- CONTENU BOUTON 2 : CODES ALT -->
+        <div id="panel2" class="panel">
+            <div class="search-wrap">
+                <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                </svg>
+                <input type="text" id="search2" class="search-box">
+            </div>
+            <div id="content2"></div>
+        </div>
+    </div>
+
+    <div class="toast" id="toast">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"/>
+        </svg>
+        <span id="toastText"></span>
+    </div>
+
+    <script>
+        // --- TRADUCTIONS MULTILINGUES ---
+        const UI_TEXT = {
+            fr: {
+                pageTitle: 'KeyAtlas — Raccourcis & Codes Alt',
+                subtitle: "Choisis l'un des deux boutons pour trouver ce dont tu as besoin",
+                darkMode: 'Mode Sombre',
+                lightMode: 'Mode Clair',
+                btn1Title: '1. Raccourcis Clavier',
+                btn1Desc: "Ctrl + C, Ctrl + Z, captures d'écran, navigateur, zoom...",
+                btn2Title: '2. Codes Alt & Symboles',
+                btn2Desc: 'Alt + 66 (B), Alt + 13 (♪), Alt + 0151 (—), flèches, symboles...',
+                search1: 'Tape ce que tu cherches (ex: copier, capture, zoom, fermer, onglet...)',
+                search2: 'Tape un numéro ou un nom (ex: 66, 0151, coeur, flèche, euro, B...)',
+                empty1: 'Aucun raccourci trouvé.',
+                empty2: 'Aucun code ou symbole trouvé.',
+                copied: 'Copié',
+                groups1: ['Les indispensables', 'Windows & Écran', 'Internet (Chrome, Edge, Firefox...)', 'Texte & Écriture'],
+                groups2: [
+                    '1. Symboles & Flèches (Alt + 1 à 31)',
+                    '2. Lettres, Chiffres & Ponctuation (Alt + 33 à 127)',
+                    '3. Accents, Cadres & Maths (Alt + 128 à 255)',
+                    '4. Codes avec un 0 devant (Alt + 0128 à 0255)'
+                ],
+                number: 'Chiffre', upper: 'majuscule', lower: 'minuscule', letter: 'Lettre',
+                symbol: 'Symbole', house: 'Maison', nbsp: 'Espace insécable', char: 'Caractère'
+            },
+            en: {
+                pageTitle: 'KeyAtlas — Shortcuts & Alt Codes',
+                subtitle: 'Choose one of the two buttons to find what you need',
+                darkMode: 'Dark Mode',
+                lightMode: 'Light Mode',
+                btn1Title: '1. Keyboard Shortcuts',
+                btn1Desc: 'Ctrl + C, Ctrl + Z, screenshots, browser, zoom...',
+                btn2Title: '2. Alt Codes & Symbols',
+                btn2Desc: 'Alt + 66 (B), Alt + 13 (♪), Alt + 0151 (—), arrows, symbols...',
+                search1: 'Type what you need (e.g. copy, screenshot, zoom, close, tab...)',
+                search2: 'Type a number or name (e.g. 66, 0151, heart, arrow, euro, B...)',
+                empty1: 'No shortcut found.',
+                empty2: 'No code or symbol found.',
+                copied: 'Copied',
+                groups1: ['Essentials', 'Windows & Screen', 'Browser (Chrome, Edge, Firefox...)', 'Text & Editing'],
+                groups2: [
+                    '1. Symbols & Arrows (Alt + 1 to 31)',
+                    '2. Letters, Numbers & Punctuation (Alt + 33 to 127)',
+                    '3. Accents, Borders & Math (Alt + 128 to 255)',
+                    '4. Leading-Zero Codes (Alt + 0128 to 0255)'
+                ],
+                number: 'Digit', upper: 'uppercase', lower: 'lowercase', letter: 'Letter',
+                symbol: 'Symbol', house: 'House', nbsp: 'Non-breaking space', char: 'Character'
+            },
+            es: {
+                pageTitle: 'KeyAtlas — Atajos y Códigos Alt',
+                subtitle: 'Elige uno de los dos botones para encontrar lo que necesitas',
+                darkMode: 'Modo Oscuro',
+                lightMode: 'Modo Claro',
+                btn1Title: '1. Atajos de Teclado',
+                btn1Desc: 'Ctrl + C, Ctrl + Z, capturas de pantalla, navegador, zoom...',
+                btn2Title: '2. Códigos Alt y Símbolos',
+                btn2Desc: 'Alt + 66 (B), Alt + 13 (♪), Alt + 0151 (—), flechas, símbolos...',
+                search1: 'Escribe lo que buscas (ej: copiar, captura, zoom, cerrar, pestaña...)',
+                search2: 'Escribe un número o nombre (ej: 66, 0151, corazón, flecha, euro, B...)',
+                empty1: 'No se encontraron atajos.',
+                empty2: 'No se encontraron códigos o símbolos.',
+                copied: 'Copiado',
+                groups1: ['Imprescindibles', 'Windows y Pantalla', 'Navegador (Chrome, Edge, Firefox...)', 'Texto y Edición'],
+                groups2: [
+                    '1. Símbolos y Flechas (Alt + 1 a 31)',
+                    '2. Letras, Números y Puntuación (Alt + 33 a 127)',
+                    '3. Acentos, Marcos y Matemáticas (Alt + 128 a 255)',
+                    '4. Códigos con 0 delante (Alt + 0128 a 0255)'
+                ],
+                number: 'Dígito', upper: 'mayúscula', lower: 'minúscula', letter: 'Letra',
+                symbol: 'Símbolo', house: 'Casa', nbsp: 'Espacio duro', char: 'Carácter'
+            },
+            de: {
+                pageTitle: 'KeyAtlas — Tastenkürzel & Alt-Codes',
+                subtitle: 'Wähle eine der beiden Schaltflächen, um zu finden, was du brauchst',
+                darkMode: 'Dunkelmodus',
+                lightMode: 'Hellmodus',
+                btn1Title: '1. Tastenkürzel',
+                btn1Desc: 'Strg + C, Strg + Z, Screenshots, Browser, Zoom...',
+                btn2Title: '2. Alt-Codes & Symbole',
+                btn2Desc: 'Alt + 66 (B), Alt + 13 (♪), Alt + 0151 (—), Pfeile, Symbole...',
+                search1: 'Suche nach Funktion (z. B. kopieren, Screenshot, Zoom, Tab...)',
+                search2: 'Zahl oder Namen eingeben (z. B. 66, 0151, Herz, Pfeil, Euro, B...)',
+                empty1: 'Kein Tastenkürzel gefunden.',
+                empty2: 'Kein Code oder Symbol gefunden.',
+                copied: 'Kopiert',
+                groups1: ['Unverzichtbar', 'Windows & Bildschirm', 'Browser (Chrome, Edge, Firefox...)', 'Text & Bearbeitung'],
+                groups2: [
+                    '1. Symbole & Pfeile (Alt + 1 bis 31)',
+                    '2. Buchstaben, Zahlen & Zeichen (Alt + 33 bis 127)',
+                    '3. Akzente, Rahmen & Mathe (Alt + 128 bis 255)',
+                    '4. Codes mit führender 0 (Alt + 0128 bis 0255)'
+                ],
+                number: 'Ziffer', upper: 'Großbuchstabe', lower: 'Kleinbuchstabe', letter: 'Buchstabe',
+                symbol: 'Symbol', house: 'Haus', nbsp: 'Geschütztes Leerzeichen', char: 'Zeichen'
+            },
+            it: {
+                pageTitle: 'KeyAtlas — Scorciatoie e Codici Alt',
+                subtitle: 'Scegli uno dei due pulsanti per trovare ciò di cui hai bisogno',
+                darkMode: 'Modalità Scura',
+                lightMode: 'Modalità Chiara',
+                btn1Title: '1. Scorciatoie da Tastiera',
+                btn1Desc: 'Ctrl + C, Ctrl + Z, screenshot, browser, zoom...',
+                btn2Title: '2. Codici Alt e Simboli',
+                btn2Desc: 'Alt + 66 (B), Alt + 13 (♪), Alt + 0151 (—), frecce, simboli...',
+                search1: 'Cerca una funzione (es: copia, screenshot, zoom, chiudi, scheda...)',
+                search2: 'Scrivi un numero o nome (es: 66, 0151, cuore, freccia, euro, B...)',
+                empty1: 'Nessuna scorciatoia trovata.',
+                empty2: 'Nessun codice o simbolo trovato.',
+                copied: 'Copiato',
+                groups1: ['Indispensabili', 'Windows e Schermo', 'Browser (Chrome, Edge, Firefox...)', 'Testo e Modifica'],
+                groups2: [
+                    '1. Simboli e Frecce (Alt + 1 a 31)',
+                    '2. Lettere, Numeri e Punteggiatura (Alt + 33 a 127)',
+                    '3. Accenti, Cornici e Matematica (Alt + 128 a 255)',
+                    '4. Codici con 0 iniziale (Alt + 0128 a 0255)'
+                ],
+                number: 'Cifra', upper: 'maiuscola', lower: 'minuscola', letter: 'Lettera',
+                symbol: 'Simbolo', house: 'Casa', nbsp: 'Spazio unificatore', char: 'Carattere'
+            },
+            pt: {
+                pageTitle: 'KeyAtlas — Atalhos e Códigos Alt',
+                subtitle: 'Escolha um dos dois botões para encontrar o que precisa',
+                darkMode: 'Modo Escuro',
+                lightMode: 'Modo Claro',
+                btn1Title: '1. Atalhos de Teclado',
+                btn1Desc: 'Ctrl + C, Ctrl + Z, capturas de tela, navegador, zoom...',
+                btn2Title: '2. Códigos Alt e Símbolos',
+                btn2Desc: 'Alt + 66 (B), Alt + 13 (♪), Alt + 0151 (—), setas, símbolos...',
+                search1: 'Digite o que procura (ex: copiar, captura, zoom, fechar, aba...)',
+                search2: 'Digite um número ou nome (ex: 66, 0151, coração, seta, euro, B...)',
+                empty1: 'Nenhum atalho encontrado.',
+                empty2: 'Nenhum código ou símbolo encontrado.',
+                copied: 'Copiado',
+                groups1: ['Essenciais', 'Windows e Tela', 'Navegador (Chrome, Edge, Firefox...)', 'Texto e Edição'],
+                groups2: [
+                    '1. Símbolos e Setas (Alt + 1 a 31)',
+                    '2. Letras, Números e Pontuação (Alt + 33 a 127)',
+                    '3. Acentos, Molduras e Matemática (Alt + 128 a 255)',
+                    '4. Códigos com 0 na frente (Alt + 0128 a 0255)'
+                ],
+                number: 'Dígito', upper: 'maiúscula', lower: 'minúscula', letter: 'Letra',
+                symbol: 'Símbolo', house: 'Casa', nbsp: 'Espaço inquebrável', char: 'Caractere'
+            }
+        };
+
+        const KEY_MAP = {
+            Ctrl: { fr: 'Ctrl', en: 'Ctrl', es: 'Ctrl', de: 'Strg', it: 'Ctrl', pt: 'Ctrl' },
+            Maj: { fr: 'Maj', en: 'Shift', es: 'Mayús', de: 'Umschalt', it: 'Maiusc', pt: 'Shift' },
+            Échap: { fr: 'Échap', en: 'Esc', es: 'Esc', de: 'Esc', it: 'Esc', pt: 'Esc' },
+            ArrowLR: { fr: 'Flèche G / D', en: 'Left / Right', es: 'Flecha Izq / Der', de: 'Pfeil L / R', it: 'Freccia Sx / Dx', pt: 'Seta Esq / Dir' },
+            Backspace: { fr: 'Retour arrière', en: 'Backspace', es: 'Retroceso', de: 'Rücktaste', it: 'Backspace', pt: 'Backspace' },
+            BoldKey: { fr: 'G', en: 'B', es: 'N', de: 'F', it: 'G', pt: 'N' }
+        };
+
+        const SHORTCUT_DATA = [
+            // Groupe 0 : Indispensables
+            [
+                { keys: ['Ctrl', 'C'], desc: { fr: 'Copier', en: 'Copy', es: 'Copiar', de: 'Kopieren', it: 'Copia', pt: 'Copiar' } },
+                { keys: ['Ctrl', 'X'], desc: { fr: 'Couper (déplacer)', en: 'Cut (move)', es: 'Cortar (mover)', de: 'Ausschneiden', it: 'Taglia', pt: 'Recortar' } },
+                { keys: ['Ctrl', 'V'], desc: { fr: 'Coller', en: 'Paste', es: 'Pegar', de: 'Einfügen', it: 'Incolla', pt: 'Colar' } },
+                { keys: ['Ctrl', 'Maj', 'V'], desc: { fr: 'Coller sans mise en forme (texte simple)', en: 'Paste as plain text (no formatting)', es: 'Pegar sin formato', de: 'Ohne Formatierung einfügen', it: 'Incolla senza formattazione', pt: 'Colar sem formatação' } },
+                { keys: ['Ctrl', 'Z'], desc: { fr: 'Annuler la dernière action', en: 'Undo last action', es: 'Deshacer la última acción', de: 'Rückgängig machen', it: 'Annulla ultima azione', pt: 'Desfazer última ação' } },
+                { keys: ['Ctrl', 'Y'], desc: { fr: 'Rétablir ce qu’on vient d’annuler', en: 'Redo undone action', es: 'Rehacer acción', de: 'Wiederholen', it: 'Ripeti azione', pt: 'Refazer ação' } },
+                { keys: ['Ctrl', 'A'], desc: { fr: 'Tout sélectionner', en: 'Select all', es: 'Seleccionar todo', de: 'Alles auswählen', it: 'Seleziona tutto', pt: 'Selecionar tudo' } },
+                { keys: ['Ctrl', 'S'], desc: { fr: 'Enregistrer / Sauvegarder', en: 'Save document', es: 'Guardar', de: 'Speichern', it: 'Salva', pt: 'Salvar' } },
+                { keys: ['Ctrl', 'F'], desc: { fr: 'Rechercher un mot dans la page', en: 'Find in page', es: 'Buscar en la página', de: 'Auf Seite suchen', it: 'Trova nella pagina', pt: 'Localizar na página' } },
+                { keys: ['Ctrl', 'P'], desc: { fr: 'Imprimer ou enregistrer en PDF', en: 'Print or save as PDF', es: 'Imprimir o guardar en PDF', de: 'Drucken oder als PDF speichern', it: 'Stampa o salva in PDF', pt: 'Imprimir ou salvar em PDF' } }
+            ],
+            // Groupe 1 : Windows & Écran
+            [
+                { keys: ['Win', 'V'], desc: { fr: 'Historique du presse-papier (anciens copier-coller)', en: 'Clipboard history (past copied items)', es: 'Historial del portapapeles', de: 'Zwischenablage-Verlauf', it: 'Cronologia appunti', pt: 'Histórico da área de transferência' } },
+                { keys: ['Win', '.'], desc: { fr: 'Ouvrir le menu des symboles et caractères', en: 'Open symbols and characters picker', es: 'Abrir panel de símbolos', de: 'Symbol-Auswahl öffnen', it: 'Apri pannello simboli', pt: 'Abrir painel de símbolos' } },
+                { keys: ['Win', 'Maj', 'S'], desc: { fr: 'Faire une capture d’écran d’une zone', en: 'Take a screenshot of a selected area', es: 'Captura de pantalla de una zona', de: 'Screenshot eines Bereichs aufnehmen', it: 'Cattura schermata di una zona', pt: 'Capturar área da tela' } },
+                { keys: ['Win', 'D'], desc: { fr: 'Afficher / masquer le Bureau', en: 'Show / hide Desktop', es: 'Mostrar / ocultar Escritorio', de: 'Desktop anzeigen / ausblenden', it: 'Mostra / nascondi Desktop', pt: 'Mostrar / ocultar Área de Trabalho' } },
+                { keys: ['Win', 'E'], desc: { fr: 'Ouvrir mes dossiers (Explorateur)', en: 'Open File Explorer', es: 'Abrir Explorador de archivos', de: 'Datei-Explorer öffnen', it: 'Apri Esplora file', pt: 'Abrir Explorador de Arquivos' } },
+                { keys: ['Win', 'L'], desc: { fr: 'Verrouiller l’ordinateur', en: 'Lock computer', es: 'Bloquear el equipo', de: 'PC sperren', it: 'Blocca il computer', pt: 'Bloquear computador' } },
+                { keys: ['Alt', 'Tab'], desc: { fr: 'Changer de fenêtre ouverte', en: 'Switch between open windows', es: 'Cambiar de ventana', de: 'Zwischen Fenstern wechseln', it: 'Cambia finestra', pt: 'Alternar entre janelas' } },
+                { keys: ['Alt', 'F4'], desc: { fr: 'Fermer la fenêtre / le programme', en: 'Close active window / app', es: 'Cerrar ventana / aplicación', de: 'Aktives Fenster schließen', it: 'Chiudi finestra / app', pt: 'Fechar janela / programa' } },
+                { keys: ['F2'], desc: { fr: 'Renommer un fichier sélectionné', en: 'Rename selected file', es: 'Renombrar archivo seleccionado', de: 'Ausgewählte Datei umbenennen', it: 'Rinomina file selezionato', pt: 'Renomear arquivo selecionado' } },
+                { keys: ['Ctrl', 'Maj', 'Échap'], desc: { fr: 'Ouvrir le Gestionnaire des tâches', en: 'Open Task Manager', es: 'Abrir Administrador de tareas', de: 'Task-Manager öffnen', it: 'Apri Gestione attività', pt: 'Abrir Gerenciador de Tarefas' } },
+                { keys: ['Win', '+'], desc: { fr: 'Zoomer l’écran (Loupe Windows)', en: 'Zoom in screen (Windows Magnifier)', es: 'Ampliar pantalla (Lupa)', de: 'Bildschirm vergrößern (Lupe)', it: 'Ingrandisci schermo (Lente)', pt: 'Ampliar tela (Lupa)' } },
+                { keys: ['Win', 'Échap'], desc: { fr: 'Fermer la Loupe Windows (revenir normal)', en: 'Close Magnifier (reset screen)', es: 'Cerrar la Lupa de Windows', de: 'Bildschirmlupe schließen', it: 'Chiudi Lente di ingrandimento', pt: 'Fechar Lupa do Windows' } }
+            ],
+            // Groupe 2 : Navigateur
+            [
+                { keys: ['Ctrl', 'T'], desc: { fr: 'Ouvrir un nouvel onglet', en: 'Open new tab', es: 'Abrir nueva pestaña', de: 'Neuen Tab öffnen', it: 'Apri nuova scheda', pt: 'Abrir nova aba' } },
+                { keys: ['Ctrl', 'W'], desc: { fr: 'Fermer l’onglet actuel', en: 'Close current tab', es: 'Cerrar pestaña actual', de: 'Aktuellen Tab schließen', it: 'Chiudi scheda attuale', pt: 'Fechar aba atual' } },
+                { keys: ['Ctrl', 'Maj', 'T'], desc: { fr: 'Rouvrir le dernier onglet fermé par erreur', en: 'Reopen last closed tab', es: 'Reabrir última pestaña cerrada', de: 'Zuletzt geschlossenen Tab öffnen', it: 'Riapri ultima scheda chiusa', pt: 'Reabrir última aba fechada' } },
+                { keys: ['Ctrl', 'Tab'], desc: { fr: 'Passer à l’onglet suivant', en: 'Switch to next tab', es: 'Ir a la siguiente pestaña', de: 'Zum nächsten Tab wechseln', it: 'Passa alla scheda successiva', pt: 'Ir para a próxima aba' } },
+                { keys: ['Ctrl', 'Maj', 'N'], desc: { fr: 'Ouvrir la navigation privée', en: 'Open incognito / private window', es: 'Abrir ventana de incógnito', de: 'Privates Fenster öffnen', it: 'Apri finestra in incognito', pt: 'Abrir janela anônima' } },
+                { keys: ['Ctrl', 'H'], desc: { fr: 'Voir l’historique', en: 'Open history', es: 'Ver historial', de: 'Verlauf anzeigen', it: 'Apri cronologia', pt: 'Ver histórico' } },
+                { keys: ['Ctrl', 'J'], desc: { fr: 'Voir les téléchargements', en: 'Open downloads', es: 'Ver descargas', de: 'Downloads anzeigen', it: 'Apri download', pt: 'Ver downloads' } },
+                { keys: ['Ctrl', 'D'], desc: { fr: 'Ajouter la page aux favoris', en: 'Bookmark current page', es: 'Añadir página a favoritos', de: 'Lesezeichen hinzufügen', it: 'Aggiungi ai preferiti', pt: 'Adicionar aos favoritos' } },
+                { keys: ['Ctrl', '+'], desc: { fr: 'Zoomer la page', en: 'Zoom in page', es: 'Acercar página', de: 'Seite vergrößern', it: 'Ingrandisci pagina', pt: 'Aumentar zoom da página' } },
+                { keys: ['Ctrl', '-'], desc: { fr: 'Dézoomer la page', en: 'Zoom out page', es: 'Alejar página', de: 'Seite verkleinern', it: 'Riduci pagina', pt: 'Diminuir zoom da página' } },
+                { keys: ['Ctrl', '0'], desc: { fr: 'Remettre le zoom à 100 %', en: 'Reset zoom to 100%', es: 'Restablecer zoom al 100%', de: 'Zoom auf 100 % zurücksetzen', it: 'Ripristina zoom al 100%', pt: 'Redefinir zoom para 100%' } },
+                { keys: ['F5'], desc: { fr: 'Recharger la page', en: 'Reload page', es: 'Recargar página', de: 'Seite neu laden', it: 'Ricarica pagina', pt: 'Recarregar página' } },
+                { keys: ['F11'], desc: { fr: 'Mode plein écran', en: 'Toggle fullscreen', es: 'Pantalla completa', de: 'Vollbildmodus', it: 'Schermo intero', pt: 'Tela cheia' } }
+            ],
+            // Groupe 3 : Texte
+            [
+                { keys: ['Ctrl', 'ArrowLR'], desc: { fr: 'Avancer ou reculer mot par mot', en: 'Jump word by word', es: 'Moverse palabra por palabra', de: 'Wortweise springen', it: 'Spostati parola per parola', pt: 'Avançar ou voltar palavra por palavra' } },
+                { keys: ['Ctrl', 'Backspace'], desc: { fr: 'Supprimer un mot entier d’un coup', en: 'Delete whole previous word', es: 'Borrar palabra anterior completa', de: 'Ganzes vorheriges Wort löschen', it: 'Elimina intera parola precedente', pt: 'Apagar palavra inteira' } },
+                { keys: ['Ctrl', 'BoldKey'], desc: { fr: 'Mettre en gras (selon langue du logiciel)', en: 'Bold text', es: 'Texto en negrita', de: 'Fett formatieren', it: 'Grassetto', pt: 'Negrito' } },
+                { keys: ['Ctrl', 'I'], desc: { fr: 'Mettre en italique', en: 'Italic text', es: 'Texto en cursiva', de: 'Kursiv formatieren', it: 'Corsivo', pt: 'Itálico' } },
+                { keys: ['Ctrl', 'U'], desc: { fr: 'Souligner le texte', en: 'Underline text', es: 'Subrayar texto', de: 'Text unterstreichen', it: 'Sottolineato', pt: 'Sublinhado' } }
+            ]
+        ];
+
+        // --- CODES ALT ---
+        const DOS_LOW = [
+            ['☺', { fr: 'Smiley clair', en: 'Light smiley', es: 'Carita clara', de: 'Heller Smiley', it: 'Faccina chiara', pt: 'Rosto claro' }],
+            ['☻', { fr: 'Smiley plein', en: 'Dark smiley', es: 'Carita oscura', de: 'Dunkler Smiley', it: 'Faccina scura', pt: 'Rosto escuro' }],
+            ['♥', { fr: 'Cœur', en: 'Heart', es: 'Corazón', de: 'Herz', it: 'Cuore', pt: 'Coração' }],
+            ['♦', { fr: 'Carreau', en: 'Diamond', es: 'Diamante', de: 'Karo', it: 'Quadri', pt: 'Ouros' }],
+            ['♣', { fr: 'Trèfle', en: 'Club', es: 'Trébol', de: 'Kreuz', it: 'Fiori', pt: 'Paus' }],
+            ['♠', { fr: 'Pique', en: 'Spade', es: 'Pica', de: 'Pik', it: 'Picche', pt: 'Espadas' }],
+            ['•', { fr: 'Puce / Point', en: 'Bullet', es: 'Viñeta', de: 'Aufzählungspunkt', it: 'Punto elenco', pt: 'Marcador' }],
+            ['◘', { fr: 'Puce carrée', en: 'Inverse bullet', es: 'Viñeta cuadrada', de: 'Quadrat-Punkt', it: 'Punto quadrato', pt: 'Marcador quadrado' }],
+            ['○', { fr: 'Rond vide', en: 'White circle', es: 'Círculo vacío', de: 'Leerer Kreis', it: 'Cerchio vuoto', pt: 'Círculo vazio' }],
+            ['◙', { fr: 'Rond carré', en: 'Inverse circle', es: 'Círculo cuadrado', de: 'Inverser Kreis', it: 'Cerchio quadrato', pt: 'Círculo quadrado' }],
+            ['♂', { fr: 'Homme / Masculin', en: 'Male sign', es: 'Masculino', de: 'Männlich', it: 'Maschile', pt: 'Masculino' }],
+            ['♀', { fr: 'Femme / Féminin', en: 'Female sign', es: 'Femenino', de: 'Weiblich', it: 'Femminile', pt: 'Feminino' }],
+            ['♪', { fr: 'Note musique', en: 'Eighth note', es: 'Nota musical', de: 'Musiknote', it: 'Nota musicale', pt: 'Nota musical' }],
+            ['♫', { fr: 'Double note musique', en: 'Beamed notes', es: 'Doble nota', de: 'Doppelnote', it: 'Doppia nota', pt: 'Nota dupla' }],
+            ['☼', { fr: 'Soleil', en: 'Sun', es: 'Sol', de: 'Sonne', it: 'Sole', pt: 'Sol' }],
+            ['►', { fr: 'Flèche droite / Play', en: 'Right pointer / Play', es: 'Flecha derecha / Play', de: 'Rechtspfeil / Play', it: 'Freccia destra / Play', pt: 'Seta direita / Play' }],
+            ['◄', { fr: 'Flèche gauche pleine', en: 'Left pointer', es: 'Flecha izquierda', de: 'Linkspfeil', it: 'Freccia sinistra', pt: 'Seta esquerda' }],
+            ['↕', { fr: 'Flèche haut bas', en: 'Up down arrow', es: 'Flecha arriba abajo', de: 'Pfeil hoch runter', it: 'Freccia su giù', pt: 'Seta cima baixo' }],
+            ['‼', { fr: 'Double exclamation', en: 'Double exclamation', es: 'Doble exclamación', de: 'Doppeltes Ausrufezeichen', it: 'Doppio punto esclamativo', pt: 'Dupla exclamação' }],
+            ['¶', { fr: 'Paragraphe', en: 'Pilcrow / Paragraph', es: 'Párrafo', de: 'Absatzzeichen', it: 'Paragrafo', pt: 'Parágrafo' }],
+            ['§', { fr: 'Section', en: 'Section sign', es: 'Sección', de: 'Paragraf', it: 'Sezione', pt: 'Seção' }],
+            ['▬', { fr: 'Rectangle', en: 'Black rectangle', es: 'Rectángulo', de: 'Rechteck', it: 'Rettangolo', pt: 'Retângulo' }],
+            ['↨', { fr: 'Flèche verticale', en: 'Up down arrow base', es: 'Flecha vertical', de: 'Vertikaler Pfeil', it: 'Freccia verticale', pt: 'Seta vertical' }],
+            ['↑', { fr: 'Flèche haut', en: 'Up arrow', es: 'Flecha arriba', de: 'Pfeil hoch', it: 'Freccia su', pt: 'Seta cima' }],
+            ['↓', { fr: 'Flèche bas', en: 'Down arrow', es: 'Flecha abajo', de: 'Pfeil runter', it: 'Freccia giù', pt: 'Seta baixo' }],
+            ['→', { fr: 'Flèche droite', en: 'Right arrow', es: 'Flecha derecha', de: 'Pfeil rechts', it: 'Freccia destra', pt: 'Seta direita' }],
+            ['←', { fr: 'Flèche gauche', en: 'Left arrow', es: 'Flecha izquierda', de: 'Pfeil links', it: 'Freccia sinistra', pt: 'Seta esquerda' }],
+            ['∟', { fr: 'Angle droit', en: 'Right angle', es: 'Ángulo recto', de: 'Rechter Winkel', it: 'Angolo retto', pt: 'Ângulo reto' }],
+            ['↔', { fr: 'Flèche gauche droite', en: 'Left right arrow', es: 'Flecha izq. der.', de: 'Pfeil links rechts', it: 'Freccia sx dx', pt: 'Seta esq. dir.' }],
+            ['▲', { fr: 'Triangle haut', en: 'Up triangle', es: 'Triángulo arriba', de: 'Dreieck hoch', it: 'Triangolo su', pt: 'Triângulo cima' }],
+            ['▼', { fr: 'Triangle bas', en: 'Down triangle', es: 'Triángulo abajo', de: 'Dreieck runter', it: 'Triangolo giù', pt: 'Triângulo baixo' }]
+        ];
+
+        const CP850_HIGH = [
+            'Ç','ü','é','â','ä','à','å','ç','ê','ë','è','ï','î','ì','Ä','Å',
+            'É','æ','Æ','ô','ö','ò','û','ù','ÿ','Ö','Ü','ø','£','Ø','×','ƒ',
+            'á','í','ó','ú','ñ','Ñ','ª','º','¿','®','¬','½','¼','¡','«','»',
+            '░','▒','▓','│','┤','Á','Â','À','©','╣','║','╗','╝','¢','¥','┐',
+            '└','┴','┬','├','─','┼','ã','Ã','╚','╔','╩','╦','╠','═','╬','¤',
+            'ð','Ð','Ê','Ë','È','ı','Í','Î','Ï','┘','┌','█','▄','¦','Ì','▀',
+            'Ó','ß','Ô','Ò','õ','Õ','µ','þ','Þ','Ú','Û','Ù','ý','Ý','¯','´',
+            '-','±','‗','¾','¶','§','÷','¸','°','¨','·','¹','³','²','■',' '
+        ];
+
+        const WIN1252_MID = [
+            '€','','‚','ƒ','„','…','†','‡','ˆ','‰','Š','‹','Œ','','Ž','',
+            '','‘','’','“','”','•','–','—','˜','™','š','›','œ','','ž','Ÿ'
+        ];
+
+        const SPECIAL_NAMES = {
+            euro: { fr: 'Euro', en: 'Euro', es: 'Euro', de: 'Euro', it: 'Euro', pt: 'Euro' },
+            emdash: { fr: 'Tiret cadratin / grand tiret', en: 'Em dash', es: 'Raya / guion largo', de: 'Geviertstrich', it: 'Trattino lungo', pt: 'Travessão' },
+            endash: { fr: 'Tiret moyen', en: 'En dash', es: 'Semirraya', de: 'Halbgeviertstrich', it: 'Trattino medio', pt: 'Meia-risca' },
+            ellipsis: { fr: 'Points de suspension', en: 'Ellipsis', es: 'Puntos suspensivos', de: 'Auslassungspunkte', it: 'Puntini di sospensione', pt: 'Reticências' },
+            degree: { fr: 'Degré', en: 'Degree', es: 'Grado', de: 'Grad', it: 'Grado', pt: 'Grau' },
+            plusminus: { fr: 'Plus ou moins', en: 'Plus-minus', es: 'Más o menos', de: 'Plusminus', it: 'Più o meno', pt: 'Mais ou menos' },
+            multiply: { fr: 'Multiplier', en: 'Multiply', es: 'Multiplicar', de: 'Malzeichen', it: 'Moltiplicazione', pt: 'Multiplicação' },
+            divide: { fr: 'Diviser', en: 'Divide', es: 'Dividir', de: 'Geteilt', it: 'Divisione', pt: 'Divisão' },
+            copy: { fr: 'Copyright', en: 'Copyright', es: 'Copyright', de: 'Copyright', it: 'Copyright', pt: 'Copyright' },
+            reg: { fr: 'Marque déposée', en: 'Registered', es: 'Marca registrada', de: 'Eingetragene Marke', it: 'Marchio registrato', pt: 'Marca registrada' },
+            tm: { fr: 'Trademark', en: 'Trademark', es: 'Marca comercial', de: 'Markenzeichen', it: 'Marchio', pt: 'Marca comercial' },
+            pound: { fr: 'Livre sterling', en: 'Pound sign', es: 'Libra esterlina', de: 'Pfund', it: 'Sterlina', pt: 'Libra' },
+            guillemetL: { fr: 'Guillemet ouvrant', en: 'Left guillemet', es: 'Comilla izquierda', de: 'Anführungszeichen links', it: 'Virgoletta sinistra', pt: 'Aspa esquerda' },
+            guillemetR: { fr: 'Guillemet fermant', en: 'Right guillemet', es: 'Comilla derecha', de: 'Anführungszeichen rechts', it: 'Virgoletta destra', pt: 'Aspa direita' },
+            half: { fr: 'Demi', en: 'Half', es: 'Mitad', de: 'Halb', it: 'Metà', pt: 'Metade' },
+            quarter: { fr: 'Quart', en: 'Quarter', es: 'Cuarto', de: 'Viertel', it: 'Quarto', pt: 'Quarto' },
+            pow2: { fr: 'Carré / Puissance 2', en: 'Squared', es: 'Al cuadrado', de: 'Quadrat', it: 'Al quadrato', pt: 'Ao quadrado' },
+            pow3: { fr: 'Cube / Puissance 3', en: 'Cubed', es: 'Al cubo', de: 'Hoch drei', it: 'Al cubo', pt: 'Ao cubo' },
+            square: { fr: 'Carré plein', en: 'Black square', es: 'Cuadrado negro', de: 'Schwarzes Quadrat', it: 'Quadrato pieno', pt: 'Quadrado cheio' }
+        };
+
+        const CP850_KEYS = {
+            156: 'pound', 158: 'multiply', 169: 'reg', 171: 'half', 172: 'quarter',
+            174: 'guillemetL', 175: 'guillemetR', 184: 'copy', 241: 'plusminus',
+            246: 'divide', 248: 'degree', 252: 'pow3', 253: 'pow2', 254: 'square'
+        };
+
+        const WIN_KEYS = {
+            128: 'euro', 133: 'ellipsis', 150: 'endash', 151: 'emdash', 153: 'tm',
+            169: 'copy', 171: 'guillemetL', 174: 'reg', 176: 'degree', 177: 'plusminus',
+            178: 'pow2', 179: 'pow3', 187: 'guillemetR', 215: 'multiply', 247: 'divide'
+        };
+
+        // --- ÉTAT GLOBAL ---
+        let currentLang = 'fr';
+        let currentTheme = 'light';
+        try {
+            currentLang = localStorage.getItem('ka_lang') || 'fr';
+            currentTheme = localStorage.getItem('ka_theme') || 'light';
+        } catch (e) {}
+        if (!UI_TEXT[currentLang]) currentLang = 'fr';
+
+        const langSelect = document.getElementById('langSelect');
+        const themeBtn = document.getElementById('themeBtn');
+        const themeIconMoon = document.getElementById('themeIconMoon');
+        const themeIconSun = document.getElementById('themeIconSun');
+        const themeLabel = document.getElementById('themeLabel');
+        const subtitleText = document.getElementById('subtitleText');
+        const btn1 = document.getElementById('btn1');
+        const btn2 = document.getElementById('btn2');
+        const panel1 = document.getElementById('panel1');
+        const panel2 = document.getElementById('panel2');
+        const search1 = document.getElementById('search1');
+        const search2 = document.getElementById('search2');
+        const content1 = document.getElementById('content1');
+        const content2 = document.getElementById('content2');
+        const toast = document.getElementById('toast');
+        const toastText = document.getElementById('toastText');
+
+        langSelect.value = currentLang;
+
+        function applyTheme(theme) {
+            currentTheme = theme;
+            document.documentElement.setAttribute('data-theme', theme);
+            const t = UI_TEXT[currentLang];
+            if (theme === 'light') {
+                themeIconMoon.style.display = 'block';
+                themeIconSun.style.display = 'none';
+                themeLabel.textContent = t.darkMode;
+            } else {
+                themeIconMoon.style.display = 'none';
+                themeIconSun.style.display = 'block';
+                themeLabel.textContent = t.lightMode;
+            }
+            try { localStorage.setItem('ka_theme', theme); } catch (e) {}
+        }
+
+        function applyLanguage(lang) {
+            currentLang = lang;
+            document.documentElement.lang = lang;
+            const t = UI_TEXT[lang];
+            document.title = t.pageTitle;
+            subtitleText.textContent = t.subtitle;
+            document.getElementById('btn1Title').textContent = t.btn1Title;
+            document.getElementById('btn1Desc').textContent = t.btn1Desc;
+            document.getElementById('btn2Title').textContent = t.btn2Title;
+            document.getElementById('btn2Desc').textContent = t.btn2Desc;
+            search1.placeholder = t.search1;
+            search2.placeholder = t.search2;
+            applyTheme(currentTheme);
+            renderShortcuts();
+            renderAlt();
+            try { localStorage.setItem('ka_lang', lang); } catch (e) {}
+        }
+
+        langSelect.addEventListener('change', () => applyLanguage(langSelect.value));
+
+        themeBtn.addEventListener('click', () => {
+            applyTheme(currentTheme === 'light' ? 'dark' : 'light');
+        });
+
+        btn1.addEventListener('click', () => {
+            btn1.classList.add('active');
+            btn2.classList.remove('active');
+            panel1.classList.add('active');
+            panel2.classList.remove('active');
+        });
+
+        btn2.addEventListener('click', () => {
+            btn2.classList.add('active');
+            btn1.classList.remove('active');
+            panel2.classList.add('active');
+            panel1.classList.remove('active');
+        });
+
+        function renderShortcuts() {
+            const t = UI_TEXT[currentLang];
+            const q = search1.value.trim().toLowerCase();
+            content1.innerHTML = '';
+            let totalFound = 0;
+
+            SHORTCUT_DATA.forEach((items, groupIdx) => {
+                const localizedItems = items.map(item => ({
+                    keys: item.keys.map(k => (KEY_MAP[k] ? KEY_MAP[k][currentLang] : k)),
+                    desc: item.desc[currentLang]
+                }));
+
+                const matched = localizedItems.filter(item =>
+                    !q ||
+                    item.desc.toLowerCase().includes(q) ||
+                    item.keys.join(' ').toLowerCase().includes(q)
+                );
+
+                if (matched.length === 0) return;
+                totalFound += matched.length;
+
+                const title = document.createElement('div');
+                title.className = 'group-title';
+                title.textContent = t.groups1[groupIdx];
+                content1.appendChild(title);
+
+                const grid = document.createElement('div');
+                grid.className = 'shortcuts-grid';
+
+                matched.forEach(item => {
+                    const card = document.createElement('div');
+                    card.className = 'shortcut-card';
+
+                    const keysDiv = document.createElement('div');
+                    keysDiv.className = 'keys';
+                    item.keys.forEach((k, idx) => {
+                        const kbd = document.createElement('kbd');
+                        kbd.textContent = k;
+                        keysDiv.appendChild(kbd);
+                        if (idx < item.keys.length - 1) {
+                            const plus = document.createElement('span');
+                            plus.className = 'plus';
+                            plus.textContent = '+';
+                            keysDiv.appendChild(plus);
+                        }
+                    });
+
+                    const descDiv = document.createElement('div');
+                    descDiv.className = 'desc';
+                    descDiv.textContent = item.desc;
+
+                    card.append(keysDiv, descDiv);
+                    grid.appendChild(card);
+                });
+
+                content1.appendChild(grid);
+            });
+
+            if (totalFound === 0) {
+                const emp = document.createElement('div');
+                emp.className = 'empty';
+                emp.textContent = t.empty1;
+                content1.appendChild(emp);
+            }
+        }
+
+        function getAltGroups() {
+            const t = UI_TEXT[currentLang];
+            return [
+                {
+                    title: t.groups2[0],
+                    items: DOS_LOW.map((pair, idx) => ({
+                        code: String(idx + 1),
+                        char: pair[0],
+                        name: pair[1][currentLang]
+                    }))
+                },
+                {
+                    title: t.groups2[1],
+                    items: Array.from({ length: 95 }, (_, idx) => {
+                        const num = idx + 33;
+                        const ch = num === 127 ? '⌂' : String.fromCharCode(num);
+                        let name = t.symbol;
+                        if (num >= 48 && num <= 57) name = `${t.number} ${ch}`;
+                        else if (num >= 65 && num <= 90) name = `${t.letter} ${ch} (${t.upper})`;
+                        else if (num >= 97 && num <= 122) name = `${t.letter} ${ch} (${t.lower})`;
+                        else if (num === 127) name = t.house;
+                        return { code: String(num), char: ch, name };
+                    })
+                },
+                {
+                    title: t.groups2[2],
+                    items: CP850_HIGH.map((ch, idx) => {
+                        const num = idx + 128;
+                        const display = ch === ' ' ? '␣' : ch;
+                        const specKey = CP850_KEYS[num];
+                        const name = specKey
+                            ? SPECIAL_NAMES[specKey][currentLang]
+                            : (num === 255 ? t.nbsp : `${t.char} ${display}`);
+                        return { code: String(num), char: display, name };
+                    })
+                },
+                {
+                    title: t.groups2[3],
+                    items: (() => {
+                        const list = [];
+                        for (let num = 128; num <= 255; num++) {
+                            const ch = num <= 159 ? WIN1252_MID[num - 128] : String.fromCharCode(num);
+                            if (!ch) continue;
+                            const display = ch === ' ' ? '␣' : ch;
+                            const specKey = WIN_KEYS[num];
+                            const name = specKey
+                                ? SPECIAL_NAMES[specKey][currentLang]
+                                : (num === 160 ? t.nbsp : `${t.char} ${display}`);
+                            list.push({ code: '0' + num, char: display, name });
+                        }
+                        return list;
+                    })()
+                }
+            ];
+        }
+
+        let toastTimer = null;
+        function copyChar(ch) {
+            const real = ch === '␣' ? ' ' : ch;
+            if (navigator.clipboard && window.isSecureContext) {
+                navigator.clipboard.writeText(real).catch(() => fallbackCopy(real));
+            } else {
+                fallbackCopy(real);
+            }
+            toastText.textContent = `${UI_TEXT[currentLang].copied} : ${ch}`;
+            toast.classList.add('show');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.remove('show'), 1600);
+        }
+
+        function fallbackCopy(text) {
+            const ta = document.createElement('textarea');
+            ta.value = text;
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand('copy'); } catch (e) {}
+            document.body.removeChild(ta);
+        }
+
+        function renderAlt() {
+            const t = UI_TEXT[currentLang];
+            const q = search2.value.trim().toLowerCase();
+            content2.innerHTML = '';
+            let totalFound = 0;
+
+            getAltGroups().forEach(group => {
+                const matched = group.items.filter(item =>
+                    !q ||
+                    item.code.includes(q) ||
+                    item.char.toLowerCase().includes(q) ||
+                    item.name.toLowerCase().includes(q)
+                );
+
+                if (matched.length === 0) return;
+                totalFound += matched.length;
+
+                const title = document.createElement('div');
+                title.className = 'group-title';
+                title.textContent = group.title;
+                content2.appendChild(title);
+
+                const grid = document.createElement('div');
+                grid.className = 'alt-grid';
+
+                matched.forEach(item => {
+                    const card = document.createElement('button');
+                    card.type = 'button';
+                    card.className = 'alt-card';
+                    card.addEventListener('click', () => copyChar(item.char));
+
+                    const chDiv = document.createElement('div');
+                    chDiv.className = 'alt-char';
+                    chDiv.textContent = item.char;
+
+                    const codeDiv = document.createElement('div');
+                    codeDiv.className = 'alt-code';
+                    codeDiv.textContent = `Alt + ${item.code}`;
+
+                    const nameDiv = document.createElement('div');
+                    nameDiv.className = 'alt-name';
+                    nameDiv.textContent = item.name;
+
+                    card.append(chDiv, codeDiv, nameDiv);
+                    grid.appendChild(card);
+                });
+
+                content2.appendChild(grid);
+            });
+
+            if (totalFound === 0) {
+                const emp = document.createElement('div');
+                emp.className = 'empty';
+                emp.textContent = t.empty2;
+                content2.appendChild(emp);
+            }
+        }
+
+        search1.addEventListener('input', renderShortcuts);
+        search2.addEventListener('input', renderAlt);
+
+        // Initialisation
+        applyLanguage(currentLang);
+    </script>
+</body>
+</html>
